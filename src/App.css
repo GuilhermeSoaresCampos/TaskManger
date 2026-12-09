@@ -671,3 +671,158 @@
     font-size: 10px;
   }
 }
+
+.auth-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 28px 16px;
+}
+
+.auth-card {
+  width: min(100%, 440px);
+  padding: 36px;
+  border: 1px solid #e5ebe6;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 40px rgba(27, 49, 37, 0.07);
+}
+
+.auth-brand {
+  width: fit-content;
+  margin-bottom: 38px;
+}
+
+.auth-heading {
+  margin-bottom: 22px;
+}
+
+.auth-heading h1 {
+  margin: 0;
+  color: #193329;
+  font-size: 30px;
+  font-weight: 720;
+  letter-spacing: -1px;
+  line-height: 1.2;
+}
+
+.auth-heading > p:last-child {
+  margin-top: 8px;
+  color: #718077;
+  font-size: 13px;
+}
+
+.auth-mode-switch {
+  display: flex;
+  gap: 3px;
+  margin-bottom: 20px;
+  padding: 4px;
+  border-radius: 9px;
+  background: #f1f4f2;
+}
+
+.auth-mode-button {
+  min-height: 38px;
+  flex: 1;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #77837c;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.auth-mode-button--active {
+  background: #fff;
+  color: #287c58;
+  box-shadow: 0 1px 3px rgba(27, 49, 37, 0.1);
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-submit {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 2px;
+  font-size: 13px;
+}
+
+.auth-submit:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.auth-note {
+  margin: 17px 0 0;
+  color: #87928b;
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.account-summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.account-avatar {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: #d9f3e7;
+  color: #17885e;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.account-summary__user {
+  display: flex;
+  max-width: 220px;
+  flex-direction: column;
+  overflow: hidden;
+  line-height: 1.4;
+}
+
+.account-summary__user strong {
+  overflow: hidden;
+  color: #34473c;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.account-summary__user span {
+  overflow: hidden;
+  color: #89958d;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .auth-card {
+    padding: 28px 23px;
+  }
+
+  .auth-brand {
+    margin-bottom: 30px;
+  }
+
+  .account-summary {
+    width: 100%;
+  }
+
+  .account-summary__user {
+    flex: 1;
+  }
+}
