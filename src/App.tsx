@@ -61,29 +61,29 @@ export default function App() {
     setTasks(updatedTasks);
   }
 
-  // TODO 1:
-  // Criar função para excluir uma tarefa.
+  // PARTE 1:
+  // Criar função para excluirr uma tarefa.
 
-  // TODO 2:
-  // Criar função para editar uma tarefa.
+  // PARTE 2:
+  // Criar função para editar uma tarefa
 
-  // TODO 3:
-  // Criar filtro para tarefas concluídas e pendentes.
+  // PARTE 3:
+  // Criar filtro para tarefas concluídas e pendentes
 
-  // TODO 4:
-  // Criar pesquisa pelo título da tarefa.
+  // PARTE 4:
+  // Criar pesquisa pelo título da tarefa
 
-  // TODO 5:
+  // PARTE 5:
   // Implementar prioridades: baixa, média e alta.
 
-  // TODO 6:
-  // Salvar as tarefas no LocalStorage.
+  // PARTE 6:
+  // Salvar as tarefas no LocalStorage
 
-  // TODO 7:
+  // PARTE 7:
   // Recuperar as tarefas do LocalStorage ao iniciar o sistema.
 
-  // TODO 8:
-  // Criar indicadores de tarefas concluídas e pendentes.
+  // PARTE 8:
+  // Criar indicador de tarefas concluídas e pendente
 
   return (
     <main style={styles.container}>
